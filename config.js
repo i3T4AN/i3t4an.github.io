@@ -130,6 +130,7 @@ window.SITE = {
         { group: 'ai', url: 'https://github.com/i3T4AN/Semantic-skill-space' },
         { group: 'ai', url: 'https://github.com/i3T4AN/Archivist-MCP' },
         { group: 'ai', url: 'https://github.com/i3T4AN/KADATH' },
+        { group: 'ai', url: 'https://github.com/i3T4AN/prediction-degen' },
         { group: 'enterprise', url: 'https://github.com/i3T4AN/intune-kiosk-template-builder' },
         { group: 'enterprise', url: 'https://github.com/i3T4AN/applescript-device-rename' },
         { group: 'enterprise', url: 'https://github.com/i3T4AN/SCCM-font-install-no-restart' },
